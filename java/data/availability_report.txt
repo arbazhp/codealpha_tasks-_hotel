@@ -1,0 +1,15 @@
+AURELIA GRAND HOTEL - ROOM AVAILABILITY SNAPSHOT
+Updated: 2026-11-29T07:13:56.453445Z
+============================================================
+Room #101 | Courtyard Classic Queen    | Standard | $125.00/night | OPERATIONAL
+   -> Open (no active bookings)
+Room #104 | Heritage Twin Standard     | Standard | $138.00/night | OPERATIONAL
+   -> Open (no active bookings)
+Room #202 | Skyline Veranda Deluxe     | Deluxe   | $215.00/night | OPERATIONAL
+   -> RES-2041 (Elena Vance): 2026-11-30 to 2026-12-03 [Confirmed]
+Room #208 | Botanical Terrace Deluxe   | Deluxe   | $235.00/night | OPERATIONAL
+   -> Open (no active bookings)
+Room #301 | Aurelia Executive Suite    | Suite    | $390.00/night | OPERATIONAL
+   -> Open (no active bookings)
+Room #401 | Presidential Rooftop Suite | Suite    | $560.00/night | OPERATIONAL
+   -> Open (no active bookings)

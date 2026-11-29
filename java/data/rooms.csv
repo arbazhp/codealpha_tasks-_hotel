@@ -1,0 +1,7 @@
+id,roomNumber,name,floor,category,baseRate,capacity,bedType,areaSqFt,amenities,description,operationalStatus
+"rm-101","101","Courtyard Classic Queen","1","STANDARD","125.0","2","1 Queen Bed","310","High-Speed Wi-Fi|Smart TV|Work Desk|Rain Shower","Quiet garden-facing room for business and weekend stays.","OPERATIONAL"
+"rm-104","104","Heritage Twin Standard","1","STANDARD","138.0","2","2 Twin Beds","330","High-Speed Wi-Fi|Smart TV|Tea & Coffee Kettle|In-Room Safe","Bright dual-bed room with acoustic glazing.","OPERATIONAL"
+"rm-202","202","Skyline Veranda Deluxe","2","DELUXE","215.0","3","1 King Bed","450","Private Balcony|Breakfast Included|Nespresso Bar|Soaking Tub","Corner deluxe room overlooking the city skyline.","OPERATIONAL"
+"rm-208","208","Botanical Terrace Deluxe","2","DELUXE","235.0","4","2 Queen Beds","495","Garden Terrace|Breakfast Included|Mini Bar","Family-friendly deluxe room opening onto a landscaped terrace.","OPERATIONAL"
+"rm-301","301","Aurelia Executive Suite","3","SUITE","390.0","4","1 King Bed + Sofa Bed","760","Separate Living Room|Lounge Access|Airport Transfer|Jacuzzi Tub","Signature suite with dining salon and dedicated concierge.","OPERATIONAL"
+"rm-401","401","Presidential Rooftop Suite","4","SUITE","560.0","6","2 King Beds","1120","Panoramic Terrace|Private Butler|Spa Access|Private Dining","Top-floor flagship residence with 270-degree views.","OPERATIONAL"

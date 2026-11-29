@@ -1,0 +1,67 @@
+{
+  "updatedAt": "2026-11-29T07:10:55.827106+00:00",
+  "rooms": [
+    {
+      "id": "rm-101",
+      "roomNumber": "101",
+      "category": "Standard",
+      "baseRate": 125,
+      "operationalStatus": "Operational",
+      "activeBookings": []
+    },
+    {
+      "id": "rm-104",
+      "roomNumber": "104",
+      "category": "Standard",
+      "baseRate": 138,
+      "operationalStatus": "Operational",
+      "activeBookings": []
+    },
+    {
+      "id": "rm-202",
+      "roomNumber": "202",
+      "category": "Deluxe",
+      "baseRate": 215,
+      "operationalStatus": "Operational",
+      "activeBookings": [
+        {
+          "id": "RES-2041",
+          "checkInDate": "2026-11-30",
+          "checkOutDate": "2026-12-03",
+          "status": "Confirmed"
+        }
+      ]
+    },
+    {
+      "id": "rm-208",
+      "roomNumber": "208",
+      "category": "Deluxe",
+      "baseRate": 235,
+      "operationalStatus": "Operational",
+      "activeBookings": []
+    },
+    {
+      "id": "rm-301",
+      "roomNumber": "301",
+      "category": "Suite",
+      "baseRate": 390,
+      "operationalStatus": "Operational",
+      "activeBookings": [
+        {
+          "id": "RES-2042",
+          "checkInDate": "2026-12-01",
+          "checkOutDate": "2026-12-04",
+          "status": "Confirmed"
+        }
+      ]
+    },
+    {
+      "id": "rm-401",
+      "roomNumber": "401",
+      "category": "Suite",
+      "baseRate": 560,
+      "operationalStatus": "Operational",
+      "activeBookings": []
+    }
+  ]
+}
