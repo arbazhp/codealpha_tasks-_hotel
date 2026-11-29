@@ -1,0 +1,76 @@
+{
+  "updatedAt": "2026-11-29T07:10:55.827058+00:00",
+  "reservations": [
+    {
+      "id": "RES-2041",
+      "roomId": "rm-202",
+      "roomNumber": "202",
+      "roomName": "Skyline Veranda Deluxe",
+      "roomCategory": "Deluxe",
+      "guestName": "Elena Vance",
+      "guestEmail": "elena.vance@example.com",
+      "guestPhone": "+1 555-0148",
+      "guestsCount": 2,
+      "checkInDate": "2026-11-30",
+      "checkOutDate": "2026-12-03",
+      "pricing": {
+        "nights": 3,
+        "nightlyRate": 215,
+        "subtotal": 645,
+        "taxRate": 0.14,
+        "taxAmount": 90.3,
+        "serviceFee": 54,
+        "totalAmount": 789.3
+      },
+      "specialRequests": "High floor preferred, feather-free pillows.",
+      "status": "Confirmed",
+      "payment": {
+        "transactionId": "TXN-SEED-9401",
+        "authCode": "AUTH-829104",
+        "method": "Card",
+        "maskedAccount": "\u2022\u2022\u2022\u2022 \u2022\u2022\u2022\u2022 \u2022\u2022\u2022\u2022 4242",
+        "cardHolder": "Elena Vance",
+        "amountPaid": 789.3,
+        "refundedAmount": 0,
+        "status": "Paid",
+        "paidAt": "2026-11-29T07:10:55.826768+00:00"
+      },
+      "createdAt": "2026-11-29T07:10:55.826768+00:00"
+    },
+    {
+      "id": "RES-2042",
+      "roomId": "rm-301",
+      "roomNumber": "301",
+      "roomName": "Aurelia Executive Suite",
+      "roomCategory": "Suite",
+      "guestName": "Marcus Chen",
+      "guestEmail": "m.chen@example.com",
+      "guestPhone": "+1 555-0192",
+      "guestsCount": 3,
+      "checkInDate": "2026-12-01",
+      "checkOutDate": "2026-12-04",
+      "pricing": {
+        "nights": 3,
+        "nightlyRate": 390,
+        "subtotal": 1170,
+        "taxRate": 0.18,
+        "taxAmount": 210.6,
+        "serviceFee": 75,
+        "totalAmount": 1455.6
+      },
+      "specialRequests": "Airport pickup at 3:30 PM.",
+      "status": "Confirmed",
+      "payment": {
+        "transactionId": "TXN-SEED-9402",
+        "authCode": "AUTH-331094",
+        "method": "UPI",
+        "maskedAccount": "marcus.chen@okaxis",
+        "amountPaid": 1455.6,
+        "refundedAmount": 0,
+        "status": "Paid",
+        "paidAt": "2026-11-29T07:10:55.826768+00:00"
+      },
+      "createdAt": "2026-11-29T07:10:55.826768+00:00"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Dependencies & builds
+node_modules/
+dist/
+dist-ssr/
+
+# Java compiled output
+java/out/
+*.class
+
+# Python bytecode & runtime data
+__pycache__/
+*.pyc
+data/*.db
+java/data/receipt_*.txt
+
+# OS & editor files
+.DS_Store
+*.log
+.idea/
+*.iml
